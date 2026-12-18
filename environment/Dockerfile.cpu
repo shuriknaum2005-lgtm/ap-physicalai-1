@@ -34,7 +34,9 @@ RUN pip3 install --no-cache-dir \
     torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
 
 RUN pip3 install --no-cache-dir \
-    "playground[learning]==0.1.0"
+    "playground[learning]==0.1.0" \
+    "rsl-rl-lib==6.1.0" \
+    "torch==2.6.0"
 
 RUN pip3 install --no-cache-dir \
     jax==0.6.2 \

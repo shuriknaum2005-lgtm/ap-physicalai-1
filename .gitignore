@@ -207,6 +207,17 @@ marimo/_lsp/
 __marimo__/
 
 # ── Проект: логи, чекпоинты, видео ──
-logs/
+# Игнорируем прочие запуски, но сохраняем материалы ЛР1 Наумова А. О.
+logs/*
+!logs/my_first_run/
+logs/my_first_run/*
+!logs/my_first_run/config.json
+!logs/my_first_run/events.out.tfevents.*
+!logs/my_first_run/model_*.pt
+!logs/my_first_run/*.mp4
+!logs/my_first_run/experiment_logs/
+!logs/my_first_run/experiment_logs/*.txt
 *.mp4
 *.pt
+!logs/my_first_run/model_*.pt
+!logs/my_first_run/*.mp4
