@@ -9,8 +9,8 @@
 
 ## Состав репозитория
 
-- `reports/ЛР1_PandaPickCube_Наумов.docx` — отчёт по лабораторной работе № 1;
-- `reports/ЛР2_PandaPickCube.docx` — отчёт по лабораторной работе № 2;
+- `reports/Лабораторная 1.docx` — отчёт по лабораторной работе № 1;
+- `reports/Лабораторная 2.docx` — отчёт по лабораторной работе № 2;
 - `logs/my_first_run/` — 21 чекпоинт, конфигурация, TensorBoard-журнал, видео и журналы экспериментов;
 - `screenshots/vnc_desktop.png` — собственный скриншот рабочей среды noVNC;
 - `screenshots/training_curve.png` — график награды по фактическому журналу обучения;
@@ -142,7 +142,7 @@ python3 inference.py --checkpoint logs/my_first_run/model_999.pt \
 
 ## Лабораторная работа № 2
 
-Отчёт `reports/ЛР2_PandaPickCube.docx` содержит:
+Отчёт `reports/Лабораторная 2.docx` содержит:
 
 1. Три группы параметров обучения и примеры.
 2. Объяснение data-centric архитектуры.
