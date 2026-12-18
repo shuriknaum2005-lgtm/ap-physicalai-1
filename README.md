@@ -119,18 +119,7 @@ python3 inference.py --checkpoint logs/my_first_run/model_999.pt \
 
 ### 5. Результаты всех прогонов
 
-| Эксперимент | Параметры | SR, успехов из 10 | Средняя награда | Видео |
-|---|---|---:|---:|---|
-| Эксп. 1 (in-domain) | — | 10/10 | 1449,67 | [exp1_indomain.mp4](https://github.com/shuriknaum2005-lgtm/ap-physicalai-1/blob/main/logs/my_first_run/exp1_indomain.mp4) |
-| Эксп. 2, попытка 1 | `cube_x=0.15`, `cube_y=0.1` | 0/10 | 313,33 | — |
-| Эксп. 2, попытка 2 | `cube_x=0.1`, `cube_y=0.05` | 0/10 | 203,50 | — |
-| Эксп. 2, попытка 3 | `cube_x=0.05`, `cube_y=0.025` | 0/10 | 154,69 | — |
-| Эксп. 2, попытка 4 | `cube_x=0.4`, `cube_y=0.2` | 1/10 | 467,68 | — |
-| Эксп. 2, итог | `cube_x=0.45`, `cube_y=0.2` | 6/10 | 773,58 | [exp2_far.mp4](https://github.com/shuriknaum2005-lgtm/ap-physicalai-1/blob/main/logs/my_first_run/exp2_far.mp4) |
-| Эксп. 3, попытка 1 | `obs_noise=0.02` | 7/10 | 1166,46 | — |
-| Эксп. 3, итог | `obs_noise=0.03` | 5/10 | 834,34 | [exp3_noise.mp4](https://github.com/shuriknaum2005-lgtm/ap-physicalai-1/blob/main/logs/my_first_run/exp3_noise.mp4) |
-
-Полные выводы терминала сохранены в `logs/my_first_run/experiment_logs/`.
+Полная сводка — в [`results.md`](./results.md) и [`experiment_results_template.csv`](./experiment_results_template.csv).
 
 ### 6. Вывод
 
